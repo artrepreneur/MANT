@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules
+
+# Environment variables
+.env
+
+# Coverage reports
+coverage
+coverage.json
+
+# Typechain output
+typechain
+typechain-types
+
+# Hardhat build artifacts
+cache
+artifacts
+
+# Ignore agents directory (local only)
+agents/
+frontend/
+
+# macOS junk
+.DS_Store
